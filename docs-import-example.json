@@ -1,0 +1,20 @@
+{
+  "items": [
+    {
+      "categoryName": "Mobiles & Electronics",
+      "categorySlug": "mobiles-electronics",
+      "storeSlug": "priceoye",
+      "productTitle": "Samsung Galaxy A56 5G",
+      "productSlug": "samsung-galaxy-a56-5g-price-pakistan",
+      "description": "Compare Samsung Galaxy A56 5G price from trusted Pakistani ecommerce stores.",
+      "imageUrl": "/placeholder.svg",
+      "brand": "Samsung",
+      "price": 139999,
+      "salePrice": 136999,
+      "currency": "PKR",
+      "stockStatus": "Check on store",
+      "officialBadge": "Trusted electronics store",
+      "affiliateUrl": "https://priceoye.pk"
+    }
+  ]
+}
